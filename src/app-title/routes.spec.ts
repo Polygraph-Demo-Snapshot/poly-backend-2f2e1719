@@ -25,7 +25,8 @@ describe('AppTitle Routes', () => {
       });
 
       expect(response.statusCode).toBe(200);
-      expect(response.body).toBe('PolyShopping');
+      expect(response.body).toBe('"PolyShopping"');
+      expect(JSON.parse(response.body)).toBe('PolyShopping');
     });
   });
 });
